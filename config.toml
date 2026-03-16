@@ -1,0 +1,29 @@
+[basic]
+enable = true
+priority = 95
+
+[JaysonChatSummary]
+commands = ["群聊总结"]
+default_hours = 24
+max_messages = 600
+max_topics = 3
+
+# OpenAI 兼容接口（chat/completions）
+openai_base_url = ""
+openai_api_key = ""
+openai_model = ""
+request_timeout = 60
+
+# HTML -> 图片服务
+html2image_url = ""
+
+# 定时（每天固定时刻）
+schedule_enable = true
+schedule_hour = 22
+schedule_minute = 0
+schedule_second = 0
+schedule_summary_hours = 24
+schedule_random_delay_seconds = 0
+
+# 定时发送的目标群（wxid）
+target_groups = ["",""]
